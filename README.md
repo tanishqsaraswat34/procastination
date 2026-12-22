@@ -32,11 +32,19 @@ On phones, the camera follows you, a minimap shows the whole apartment, and a di
 
 Two game hours take two real minutes. Dialogs and puzzles pause the clock, so reading is never a race. Distractions visibly spend game minutes.
 
-After winning, enter one real task you're avoiding. The game turns it into three small actions and saves it on your device. The text never goes to a server.
+After winning, enter one real task you're avoiding. You can use a built-in local starter plan, or explicitly choose **Generate AI plan** to send the task to the optional Gemini backend. The task is saved in browser localStorage on your device. The local-plan option does not send the task anywhere.
 
 ## Run locally
 
-Open index.html with loop.js, loop-art.js, loop-sound.js, loop.css and assets alongside it. No server or network is needed to play. Pixel art and sounds are created in code. Font licenses are included in assets.
+The core game can still be opened directly as `index.html` and played offline. The optional Gemini task coach requires the Node server so the API key stays on the server and is never exposed in browser JavaScript.
+
+1. Install Node.js 20 or later.
+2. Copy `.env.example` to `.env` and add a **new** Google AI Studio Gemini API key as `GEMINI_API_KEY`.
+3. Run `npm start` and open `http://localhost:4173`.
+
+The player chooses **Generate AI plan** to send the task text to Gemini and receive exactly three small actions. Choosing **Use a simple plan instead** keeps task processing local. The task is stored in browser localStorage either way. Never put the API key in `loop.js`, HTML, a public repository, or frontend hosting settings. The public GitHub Pages build is static, so its task-plan button falls back to the local plan unless the API is deployed on a Node-capable host and the frontend is configured to use that backend.
+
+For a live Gemini feature, deploy the Node server on a Node-capable host (for example Render) and configure `GEMINI_API_KEY` as a private environment variable in the host dashboard. GitHub Pages is static hosting and cannot run this API route by itself. The included `render.yaml` is a deployment starting point; a deployment and a live Gemini response have not been verified as part of this package. Pixel art and sounds are created in code. Font licenses are included in assets.
 
 ## Test
 

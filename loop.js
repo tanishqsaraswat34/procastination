@@ -1068,9 +1068,13 @@ function win() {
         }),
         steps = element("ol");
       input.value = savedTask;
+      const privacy = paragraph(
+        "Your task is sent to Google Gemini only when you choose Generate AI plan. Otherwise, the local starter plan is created on this device.",
+      );
+      privacy.className = "aiPrivacy";
       const save = action(
-        "Save my small start",
-        () => {
+        "Generate AI plan ✦",
+        async () => {
           const task = input.value.trim();
           if (!task) {
             input.focus();
@@ -1083,21 +1087,45 @@ function win() {
           } catch {
             stored = false;
           }
-          steps.replaceChildren(
-            ...taskSteps(task).map((t) => element("li", {}, t)),
-          );
-          save.textContent = stored
-            ? "Saved on this device ✓"
-            : "Plan shown below · storage unavailable";
+          save.disabled = true;
+          save.textContent = "Thinking of a smaller start…";
+          steps.replaceChildren(element("li", {}, "Asking Gemini to turn this into three doable actions…"));
+          try {
+            const response = await fetch("/api/task-plan", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ task }),
+            });
+            const data = await response.json().catch(() => ({}));
+            if (!response.ok) throw new Error(data.error || "The optional Gemini backend is not available in this hosted build.");
+            steps.replaceChildren(...data.steps.map((t) => element("li", {}, t)));
+            save.textContent = stored ? "AI plan saved on this device ✓" : "AI plan ready";
+            box.append(paragraph("Generated with Google Gemini. Your task plan is saved locally."));
+          } catch (error) {
+            steps.replaceChildren(...taskSteps(task).map((t) => element("li", {}, t)));
+            save.textContent = stored ? "Use local plan · saved ✓" : "Use local starter plan";
+            box.append(paragraph("Gemini could not be reached, so the built-in plan is shown instead. " + error.message));
+          } finally {
+            save.disabled = false;
+          }
         },
         true,
       );
+      const localSave = action("Use a simple plan instead", () => {
+        const task = input.value.trim();
+        if (!task) { input.focus(); return; }
+        savedTask = task;
+        try { localStorage.setItem("later-loop-task", task); } catch {}
+        steps.replaceChildren(...taskSteps(task).map((t) => element("li", {}, t)));
+        localSave.textContent = "Local plan saved ✓";
+      });
       box.append(
         element("strong", {}, "Take one small move into your real afternoon."),
         input,
         save,
+        localSave,
         steps,
-        paragraph("This stays on this device. It is never sent to a server."),
+        privacy,
       );
       b.append(
         box,

@@ -6,7 +6,8 @@
   "scripts": {
     "test": "node tests/loop-browser.cjs",
     "test:release": "node tests/release.cjs",
-    "test:real": "node tests/final-realtime.cjs"
+    "test:real": "node tests/final-realtime.cjs",
+    "start": "node server.js"
   },
   "devDependencies": {
     "playwright": "1.66.1"
