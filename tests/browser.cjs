@@ -141,11 +141,22 @@ async function test(engine, width, height, mobile) {
     await click("dialog .primary");
     assert.equal((await s()).state, "paused");
     await click("#resume");
-    await p.clock.resume();
-    await p.goto(pathToFileURL(path.join(dir, "demo.html")).href);
-    const video = await p.locator("video").evaluate(async (v) => {
+    // Native media needs a fresh real clock, separate from the simulated game clock.
+    const media = await browser.newPage({
+      viewport: { width, height },
+      offline: true,
+      isMobile: mobile,
+      hasTouch: mobile,
+    });
+    await media.route(/^https?:/, (r) => r.abort());
+    media.on('pageerror', (e) => errors.push(e.message));
+    await media.goto(pathToFileURL(path.join(dir, "demo.html")).href);
+    const video = await media.locator("video").evaluate(async (v) => {
       v.muted = true;
-      await v.play();
+      await Promise.race([
+        v.play(),
+        new Promise((_, reject) => setTimeout(() => reject(Error('Video playback timed out')), 8000)),
+      ]);
       await new Promise((r) => setTimeout(r, 500));
       return [v.duration, v.currentTime];
     });
