@@ -1365,6 +1365,8 @@ window.addEventListener("keydown", (e) => {
     $("dialog").open
   )
     return;
+  // Keep native keyboard activation for focused interface buttons.
+  if (e.target.tagName === "BUTTON" && (k === " " || k === "enter")) return;
   if (k === "p" && !e.repeat) {
     pause();
     return;

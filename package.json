@@ -1,11 +1,12 @@
 {
   "name": "the-later-loop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "An exploration puzzle game about procrastination and the first small move.",
   "scripts": {
     "test": "node tests/loop-browser.cjs",
-    "test:release": "node tests/release.cjs"
+    "test:release": "node tests/release.cjs",
+    "test:real": "node tests/final-realtime.cjs"
   },
   "devDependencies": {
     "playwright": "1.66.1"

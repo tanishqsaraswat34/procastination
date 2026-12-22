@@ -1,5 +1,15 @@
 # Verification
 
+## Final submission pass, version 1.0.1
+
+Two fresh automated playthroughs ran with real elapsed time, without the controlled game clock. Desktop Chromium at 1366 × 768 and phone-sized WebKit at 390 × 844 both completed the full story through actual mouse, keyboard or touch input. The runs explored the rooms, submitted wrong puzzle answers, solved all three puzzles, triggered a reset through distractions, recovered the remembered discoveries, delivered the draft and saved a real-task plan. Both finished with no uncaught page errors.
+
+This pass reproduced and fixed one keyboard bug. Pressing Space on a focused interface button was swallowed by the movement handler. Focused buttons now retain native keyboard activation. The Notebook button is covered by a regression check.
+
+Held directional-pad movement and release, portrait/landscape rotation, native demo playback and the After This backup also passed the release smoke suite in desktop, phone, tablet and small landscape configurations.
+
+Run `npm run test:real` to repeat the real-time walkthroughs. They take a few minutes. The existing `npm test` command retains the faster controlled-clock walkthroughs.
+
 The Later Loop was tested in real headless browser engines using local release files with external network requests blocked.
 
 | Engine | Viewport | Input | Result |

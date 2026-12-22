@@ -142,6 +142,10 @@ async function test(engine, width, height, mobile) {
     await hit("#start");
     assert.equal(await page.evaluate(() => phase), "play");
     if (!mobile) {
+      await page.locator("#journal").focus();
+      await page.keyboard.press("Space");
+      assert.equal(await page.evaluate(() => phase), "dialog");
+      await page.keyboard.press("Escape");
       await page.keyboard.down("ArrowLeft");
       await page.clock.runFor(2000);
       await page.keyboard.up("ArrowLeft");

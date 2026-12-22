@@ -31,6 +31,34 @@ const root = path.resolve(__dirname, "..");
         await p.evaluate(() => document.body.scrollWidth <= innerWidth),
         true,
       );
+      if (touch) {
+        const right = await p.locator('[data-dir="right"]').boundingBox();
+        const before = await p.evaluate(() => x);
+        await p.mouse.move(
+          right.x + right.width / 2,
+          right.y + right.height / 2,
+        );
+        await p.mouse.down();
+        await p.waitForTimeout(250);
+        await p.mouse.up();
+        assert.ok(
+          await p.evaluate((before) => x > before + 12, before),
+          "direction pad moves",
+        );
+        const stopped = await p.evaluate(() => x);
+        await p.waitForTimeout(100);
+        assert.equal(
+          await p.evaluate(() => x),
+          stopped,
+          "direction pad releases",
+        );
+        await p.setViewportSize({ width: h, height: w });
+        await p.waitForFunction(() => phase === "dialog");
+        await p.getByRole("button", { name: "Resume →", exact: true }).click();
+        await p.setViewportSize({ width: w, height: h });
+        await p.waitForFunction(() => phase === "dialog");
+        await p.getByRole("button", { name: "Resume →", exact: true }).click();
+      }
       await p.locator("#pause").click();
       assert.equal(await p.evaluate(() => phase), "dialog");
       await p.getByRole("button", { name: "Resume →", exact: true }).click();
