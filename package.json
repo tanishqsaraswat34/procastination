@@ -1,0 +1,12 @@
+{
+  "name": "after-this",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A playable procrastination spiral and a way to start smaller.",
+  "scripts": {
+    "test": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
