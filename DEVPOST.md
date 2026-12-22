@@ -1,22 +1,29 @@
-# After This
+# The Later Loop
 
 Playable game — https://tanishqsaraswat34.github.io/procastination/
 
 Public source — https://github.com/tanishqsaraswat34/procastination
 
-Narrated demo — https://tanishqsaraswat34.github.io/procastination/demo.html
+Narrated 90-second demo — https://tanishqsaraswat34.github.io/procastination/demo.html
 
-## Required two sentences
+## Two required sentences
 
-I procrastinate by scrolling or making another plan while the task I need to finish stays untouched. In After This, those choices consume a shrinking afternoon, while breaking the assignment into tiny steps makes a playable timing challenge easier and turns starting imperfectly into visible progress.
+I procrastinate by preparing, scrolling, and waiting to feel ready while the project I need to finish stays blank. The Later Loop makes that afternoon repeat until I explore for clues, break the task into small actions, build an imperfect draft, and finally send it.
 
-## Mechanics
+## What to highlight
 
-- Avoiding the task spends time without producing work.
-- The first plan helps, but repeated planning keeps output at zero.
-- The full task has a narrow, faster target.
-- Small steps widen and slow the target.
-- Mistakes spend time without erasing work.
-- The result shows finished work, minutes avoiding, and time left.
+- A four-room apartment with keyboard, pointer and touch exploration.
+- Three distinct puzzles with environmental clues and optional hints.
+- A real time loop that preserves discoveries but resets physical items.
+- Tempting distractions that consume the afternoon without producing work.
+- A final delivery that requires letting an imperfect draft leave the room.
+- A small real-world task plan saved locally after winning.
 
-The assignment is a representative daily task. The stated personal problem is procrastination. No Devpost submission has been made.
+The personal problem is procrastination. A project deadline is the representative scenario. No Devpost submission has been made.
+
+## Preserved backups
+
+After This remains playable at https://tanishqsaraswat34.github.io/procastination/after-this-backup/
+
+Focus Firewall remains at https://tanishqsaraswat34.github.io/focus-firewall/
+

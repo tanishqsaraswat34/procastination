@@ -3,69 +3,64 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#191b2b" />
-    <title>After This — narrated demo</title>
-    <link rel="stylesheet" href="style.css?v=1" />
-    <link rel="icon" href="assets/favicon.svg" />
+    <meta name="theme-color" content="#171b2d" />
+    <title>The Later Loop — demo</title>
+    <link rel="icon" href="assets/loop.svg" />
+    <link rel="stylesheet" href="loop.css?v=1" />
     <style>
-      .film {
+      main.film {
         width: min(1080px, 94vw);
       }
       .film video {
         display: block;
         width: 100%;
         aspect-ratio: 16/9;
-        background: #191b2b;
-        border: 1px solid #595261;
+        background: #141827;
+        border: 1px solid #53566c;
         border-radius: 14px;
       }
       .film article {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        gap: 30px;
+        gap: 24px;
         margin: 25px 0;
       }
-      .film article h1 {
-        font-size: 36px;
+      .film h2 {
+        font-size: 32px;
         letter-spacing: -1px;
-        line-height: 1.1;
+        margin: 8px 0;
       }
-      .film article p {
-        color: #b8b1bd;
-        max-width: 650px;
+      .film p {
+        color: #babbd0;
+        max-width: 660px;
       }
-      .film article .primary {
-        width: auto;
-        white-space: nowrap;
-        background: #f9c87b;
-        color: #2e2d35;
+      .film .primary {
         display: inline-flex;
+        white-space: nowrap;
       }
-      .film article small {
-        color: #a9a0ad;
+      .film small {
+        color: #a5a7bf;
         font-size: 12px;
-      }
-      .film .brand {
-        font-size: 20px;
       }
       @media (max-width: 700px) {
         .film article {
           display: block;
         }
-        .film article h1 {
-          font-size: 30px;
-        }
         .film article .primary {
-          margin: 18px 0 8px;
+          margin: 12px 0;
         }
-        .film header > a:last-child {
+        .film h2 {
+          font-size: 26px;
+        }
+        .film header a:last-child {
           font-size: 12px;
         }
       }
-      @media (orientation: landscape) and (max-height: 550px) {
+      @media (orientation: landscape) and (max-height: 600px) {
         .film header {
           display: flex;
+          height: 50px;
         }
         .film footer {
           display: flex;
@@ -77,15 +72,16 @@
     <main class="film">
       <header>
         <a class="brand" href="index.html"
-          ><span class="mark">a</span> after this</a
-        ><a href="index.html">← Play the game</a>
+          ><span class="loopMark">↻</span>
+          <h1>the later loop</h1></a
+        ><a href="index.html">← Back to game</a>
       </header>
       <video
         controls
         playsinline
         preload="metadata"
         poster="cover.png"
-        aria-label="After This, a 90-second narrated demonstration about procrastination"
+        aria-label="90-second narrated browser playthrough of The Later Loop"
       >
         <source src="demo-90s.mp4" type="video/mp4" />
         <track
@@ -97,26 +93,23 @@
       </video>
       <article>
         <div>
-          <span class="eyebrow">90 SECOND DEMO</span>
-          <h1>The document is still blank.</h1>
+          <span class="eyebrow">90 SECOND PLAYTHROUGH</span>
+          <h2>Same afternoon. A smaller first move.</h2>
           <p>
-            Watch a scroll, a planning detour, and one attempt to do everything
-            at once. Then see how making the next step tiny changes the
-            challenge.
+            Explore the apartment, lose an afternoon to the phone, and use a
+            remembered clue to try again. Solve the three puzzles and carry an
+            imperfect project to the outbox.
           </p>
           <small
-            >Synthetic English narration, original low-volume music, and visible
-            captions. This is an automated recording of the real browser
-            game.</small
+            >Automated recording of the real browser game. Synthetic narration,
+            quiet original music and visible captions.</small
           >
         </div>
-        <a class="primary" href="index.html">Try your afternoon →</a>
+        <a class="primary" href="index.html">Play your afternoon →</a>
       </article>
       <footer>
-        <a download href="demo-90s.mp4">Download the video ↓</a
-        ><a href="https://github.com/tanishqsaraswat34/procastination"
-          >GitHub ↗</a
-        >
+        <a download href="demo-90s.mp4">Download the demo ↓</a
+        ><a href="after-this-backup/index.html">After This backup ↗</a>
       </footer>
     </main>
   </body>

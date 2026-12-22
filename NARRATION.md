@@ -2,22 +2,22 @@
 
 Synthetic English narration uses Microsoft Andrew Neural. The music is an original instrumental mixed below the voice. Captions are burned into the video, with a separate VTT file for accessible playback.
 
-I keep telling myself I'll start after this. Then the afternoon disappears, and my assignment is still blank.
+I keep putting off my project until the afternoon is gone. The Later Loop turns that procrastination into an apartment I can't leave.
 
-After This turns that procrastination loop into a game. Ninety game minutes pass in ninety real seconds.
+I explore four rooms and inspect anything that glows. A note on the fridge gives me a clue worth remembering.
 
-I can scroll for relief, or rewrite my plan. The clock jumps forward, but actual work stays at zero.
+The phone offers one quick video. It takes a chunk out of the afternoon, without making any progress on my project.
 
-Doing everything at once makes the green window tiny. If I miss, I lose time, but keep my progress.
+When six arrives, the room resets. But my notebook remembers the clue. The next attempt can be different.
 
-So I make the task smaller. Finish the whole assignment becomes open the document. The target widens and slows down.
+The task board helps me find a workable order. Open the project, make a rough draft, then send it.
 
-I tap when the needle is green. Three small moves finish one step.
+The kitchen clue opens the study trunk. My old notebook already has a beginning I can build on.
 
-Then I write one rough sentence. Add the next piece. Tidy it, and send.
+At the desk, I rotate tiles to connect a single route. The spare pieces can stay imperfect. I only need one working draft.
 
-I don't have to feel perfectly ready. I just need a first move I can actually do.
+Then I carry it to the outbox. The final move is letting an imperfect project leave the room.
 
-The results show what I finished, how much time I spent avoiding it, and what I had left.
+The loop breaks when I send it. I can turn a real task I'm avoiding into small next actions, saved on my device.
 
-That's how I face procrastination. Make the next step tiny, start imperfectly, and let real progress replace another plan.
+That's how I face procrastination. Find a smaller first move, make a rough version, and finish something.

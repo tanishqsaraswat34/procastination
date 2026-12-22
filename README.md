@@ -1,32 +1,46 @@
-# After This
+# The Later Loop
 
-A game about procrastination, made for LARPATHON on December 22, 2026.
+[Play the game](https://tanishqsaraswat34.github.io/procastination/) · [Watch the narrated demo](https://tanishqsaraswat34.github.io/procastination/demo.html)
 
-[Play](https://tanishqsaraswat34.github.io/procastination/) · [Narrated demo](https://tanishqsaraswat34.github.io/procastination/demo.html)
+![The Later Loop](cover.png)
 
-“I'll start after this.” One scroll becomes another plan. The afternoon slips away and the document is still blank.
+“I'll start after this.” Six o'clock arrives. The afternoon resets. What you learn stays.
 
-You have one assignment and 90 game minutes, compressed into 90 real seconds. The timing challenge represents the effort of making a concrete move. A looming task gives you a narrow target. Breaking it into small steps widens the target and slows the needle.
+An original top-down exploration puzzle game about procrastination, built for LARPATHON on December 22, 2026.
 
-## Play
+## Explore the apartment
 
-1. Face the blank page to start the clock.
-2. Choose **Make it tiny** or **I'll do it all at once**.
-3. Tap the work button or press Space when the needle is green.
-4. Complete twelve moves to finish. In tiny mode, three moves complete each of four steps.
-5. A miss costs two minutes and preserves your progress.
+The study has a blank project. The studio has a task board. The kitchen holds a clue you left yourself. The living room has a very convincing phone.
 
-The first plan helps a little. Repeated planning spends time without completing work. A scroll costs twelve game minutes, including the short time away from the task. P or the pause button stops the clock.
+Find a smaller way to begin, recover your old notebook, and build a rough draft. Deliver it to the outbox before six to break the loop.
 
-The small steps are opening the document, writing one rough sentence, adding the next piece, and tidying and sending it.
+Three different puzzles ask you to order useful actions, read an environmental clue, and connect a single working route. You can inspect the little plant, have another cup of tea, find a perfect template, or watch a cat video. Some of those choices make the afternoon shorter without making a draft.
+
+Discoveries persist across loops and refreshes. Physical items return to their rooms. A faint echo follows your previous route.
+
+## Controls
+
+| Action | Keyboard | Pointer or touch |
+| --- | --- | --- |
+| Walk | WASD or arrows | Click or tap open floor |
+| Inspect | E or Space near an object | Click or tap an object |
+| Notebook | J | Notebook button |
+| Pause | P | Pause button |
+| Sound | Speaker button | Speaker button |
+
+On phones, the camera follows you, a minimap shows the whole apartment, and a directional pad provides another way to move. Tapping an object automatically walks around walls and furniture to reach it.
+
+Two game hours take two real minutes. Dialogs and puzzles pause the clock, so reading is never a race. Distractions visibly spend game minutes.
+
+After winning, enter one real task you're avoiding. The game turns it into three small actions and saves it on your device. The text never goes to a server.
 
 ## Run locally
 
-Open index.html with the rest of the files and assets folder alongside it. No server, external requests, account, or installation is needed to play. Original pixel artwork is drawn in art.js. Optional sound effects are synthesized on the device. The bundled Space Grotesk and IBM Plex Mono fonts include their licenses.
+Open index.html with loop.js, loop-art.js, loop-sound.js, loop.css and assets alongside it. No server or network is needed to play. Pixel art and sounds are created in code. Font licenses are included in assets.
 
-## Tests
+## Test
 
-With Node.js 20 or later, install the optional testing tools.
+Node.js 20 or later is needed for the optional Playwright checks.
 
 ```sh
 npm ci
@@ -34,10 +48,16 @@ npx playwright install chromium webkit
 npm test
 ```
 
-Tests use real browser engines with external requests blocked. They cover desktop and emulated phone input, timing, choices, progress, mistakes, wins, losses, restart, pause, help and rotation.
+The browser suite uses local release files with external connections blocked. It plays through the rooms, puzzles, failed attempts, a reset, the final delivery and the real-task field. See TESTING.md.
 
-## Submission
+## Backups
 
-The stated personal problem is procrastination. An assignment deadline is the scenario chosen to make it playable. See DEVPOST.md for the two-sentence description and NARRATION.md for the synthetic narration script.
+- [After This, playable backup](https://tanishqsaraswat34.github.io/procastination/after-this-backup/) is preserved in the after-this-backup folder and the backup/after-this-2026-12-22 branch.
+- [Focus Firewall](https://tanishqsaraswat34.github.io/focus-firewall/) remains in its separate repository.
 
-Focus Firewall is a separate backup project and has not been changed.
+## Demo
+
+The 90-second demo records the actual game in a browser. It includes synthetic Microsoft Andrew Neural narration, low-volume original music and burned-in captions. A separate captions.vtt file is included.
+
+The personal problem is procrastination. A project deadline is the representative scenario used to make it playable. Devpost submission is still pending.
+

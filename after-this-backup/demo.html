@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#191b2b" />
+    <title>After This — narrated demo</title>
+    <link rel="stylesheet" href="style.css?v=1" />
+    <link rel="icon" href="assets/favicon.svg" />
+    <style>
+      .film {
+        width: min(1080px, 94vw);
+      }
+      .film video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16/9;
+        background: #191b2b;
+        border: 1px solid #595261;
+        border-radius: 14px;
+      }
+      .film article {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+        margin: 25px 0;
+      }
+      .film article h1 {
+        font-size: 36px;
+        letter-spacing: -1px;
+        line-height: 1.1;
+      }
+      .film article p {
+        color: #b8b1bd;
+        max-width: 650px;
+      }
+      .film article .primary {
+        width: auto;
+        white-space: nowrap;
+        background: #f9c87b;
+        color: #2e2d35;
+        display: inline-flex;
+      }
+      .film article small {
+        color: #a9a0ad;
+        font-size: 12px;
+      }
+      .film .brand {
+        font-size: 20px;
+      }
+      @media (max-width: 700px) {
+        .film article {
+          display: block;
+        }
+        .film article h1 {
+          font-size: 30px;
+        }
+        .film article .primary {
+          margin: 18px 0 8px;
+        }
+        .film header > a:last-child {
+          font-size: 12px;
+        }
+      }
+      @media (orientation: landscape) and (max-height: 550px) {
+        .film header {
+          display: flex;
+        }
+        .film footer {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="film">
+      <header>
+        <a class="brand" href="index.html"
+          ><span class="mark">a</span> after this</a
+        ><a href="index.html">← Play the game</a>
+      </header>
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="cover.png"
+        aria-label="After This, a 90-second narrated demonstration about procrastination"
+      >
+        <source src="demo-90s.mp4" type="video/mp4" />
+        <track
+          kind="captions"
+          src="captions.vtt"
+          srclang="en"
+          label="English narration"
+        />
+      </video>
+      <article>
+        <div>
+          <span class="eyebrow">90 SECOND DEMO</span>
+          <h1>The document is still blank.</h1>
+          <p>
+            Watch a scroll, a planning detour, and one attempt to do everything
+            at once. Then see how making the next step tiny changes the
+            challenge.
+          </p>
+          <small
+            >Synthetic English narration, original low-volume music, and visible
+            captions. This is an automated recording of the real browser
+            game.</small
+          >
+        </div>
+        <a class="primary" href="index.html">Try your afternoon →</a>
+      </article>
+      <footer>
+        <a download href="demo-90s.mp4">Download the video ↓</a
+        ><a href="https://github.com/tanishqsaraswat34/procastination"
+          >GitHub ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
