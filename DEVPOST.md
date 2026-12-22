@@ -26,4 +26,3 @@ The personal problem is procrastination. A project deadline is the representativ
 After This remains playable at https://tanishqsaraswat34.github.io/procastination/after-this-backup/
 
 Focus Firewall remains at https://tanishqsaraswat34.github.io/focus-firewall/
-

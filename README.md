@@ -60,4 +60,3 @@ The browser suite uses local release files with external connections blocked. It
 The 90-second demo records the actual game in a browser. It includes synthetic Microsoft Andrew Neural narration, low-volume original music and burned-in captions. A separate captions.vtt file is included.
 
 The personal problem is procrastination. A project deadline is the representative scenario used to make it playable. Devpost submission is still pending.
-
